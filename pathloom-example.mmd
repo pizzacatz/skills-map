@@ -1,0 +1,30 @@
+flowchart TD
+A["Fictional case • Tallgrass Freight cannot send invoices, 3 days before month-end"] --> B{"Is billing blocked for the whole customer?"}
+B -->|No, one user| C["Support fixes that user's permissions"]
+B -->|Yes| D["Support opens a priority case and alerts the CSM"]
+D --> E["AI assistant gathers 30 days of tickets, usage and release notes"]
+E --> F{"Does a person confirm the AI summary matches the evidence?"}
+F -->|No| G["Support lead corrects the summary by hand"]
+G --> H{"What is the root cause?"}
+F -->|Yes| H
+H -->|Product bug| I["Engineering ships a hotfix"]
+H -->|Customer data| J["Services cleans the import file with the customer"]
+H -->|Training gap| K["CSM runs a 30-minute walkthrough"]
+I --> L{"Fix verified on the customer's own data?"}
+J --> L
+K --> L
+L -->|No| M["Daily call with Support, Services and Engineering"]
+M -->|Re-diagnose| H
+L -->|Yes| N["CSM sends the customer a plain-language update"]
+N --> O{"Did the customer miss month-end close?"}
+O -->|Yes| P["Account manager offers a service credit"]
+P --> Q["Log the root cause in the knowledge base"]
+O -->|No| Q
+Q --> R{"Same cause 3 or more times this quarter?"}
+R -->|Yes| S["Write an automation proposal with expected hours saved"]
+S --> T{"14-day check: invoices flowing without help?"}
+R -->|No| T
+T -->|No| U["CSM books a follow-up session"]
+U -->|Check again| T
+T -->|Yes| Z["Close the case and record time to resolution"]
+C --> Y["Close the case as a single-user fix"]

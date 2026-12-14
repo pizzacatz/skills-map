@@ -21,7 +21,7 @@ An automated pipeline refreshes a searchable explorer of 4,000+ community-shared
 
 > Support launches through stakeholder demonstrations, training, and handoff to the teams who will use and maintain each solution.
 
-**[pathloom](https://github.com/pizzacatz/pathloom)** · [live](https://pizzacatz.github.io/pathloom/)  
+**[pathloom](https://github.com/pizzacatz/pathloom)** · [live](https://pizzacatz.github.io/pathloom/) · [example walkthrough](https://pizzacatz.github.io/skills-map/pathloom-example.html)  
 Turns a process flowchart into a clickable, step-by-step walkthrough that is shared as one offline HTML file. Made for training and handoff.
 
 > Define success measures up front, measure results after launch, and improve solutions based on data and user feedback.
